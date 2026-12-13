@@ -1,0 +1,14 @@
+{
+  "name":"ربات‌های شگفت‌انگیز کیان",
+  "short_name":"ربات‌های کیان",
+  "description":"بازی آموزشی هفته پژوهش با پنج ربات الهام‌گرفته از جانوران",
+  "lang":"fa",
+  "dir":"rtl",
+  "start_url":"./",
+  "scope":"./",
+  "display":"fullscreen",
+  "orientation":"any",
+  "background_color":"#06131f",
+  "theme_color":"#10bfc3",
+  "icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}

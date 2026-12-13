@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"><meta name="theme-color" content="#071a2b"><meta name="description" content="بازی آموزشی ربات‌های شگفت‌انگیز کیان برای هفته پژوهش"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="ربات‌های کیان"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icon.svg"><title>ربات‌های شگفت‌انگیز کیان</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<canvas id="game" aria-label="محیط سه‌بعدی بازی"></canvas>
+<section id="start" class="panel show">
+  <div class="badge">پروژه هفته پژوهش</div><h1>ربات‌های شگفت‌انگیز کیان</h1><p>از طبیعت یاد بگیر، مأموریت علمی را انجام بده و رکورد بساز!</p>
+  <div id="heroes" class="heroes"></div>
+  <div class="tip" id="heroTip"></div><button id="play">شروع مأموریت</button><button id="how" class="ghost">روش بازی</button>
+</section>
+<section id="help" class="panel"><h2>راهنمای بازی</h2><p>با دکمه‌های جهت یا کلیدهای WASD حرکت کن. دکمه «توانایی» قدرت مخصوص ربات را فعال می‌کند. همه هدف‌های نورانی را پیش از پایان زمان جمع کن.</p><div class="keys"><b>حرکت</b> جهت‌ها / WASD<br><b>توانایی</b> Space یا دکمه ⚡</div><button id="closeHelp">فهمیدم!</button></section>
+<header id="hud"><div><small>امتیاز</small><strong id="score">۰</strong></div><div class="mission"><span id="heroIcon">🦗</span><p><b id="missionName"></b><small id="missionText"></small></p></div><div><small>زمان</small><strong id="time">۶۰</strong></div></header>
+<div id="toast"></div><div id="progress"><i></i></div>
+<div id="controls"><div class="dpad"><button data-k="up">▲</button><button data-k="right">▶</button><button data-k="down">▼</button><button data-k="left">◀</button></div><button id="power">⚡<small>توانایی</small></button></div>
+<section id="result" class="panel"><div id="resultIcon">🏆</div><h2 id="resultTitle">آفرین پژوهشگر!</h2><p id="resultText"></p><div class="finalScore"><small>امتیاز نهایی</small><b id="finalScore">۰</b></div><button id="again">دوباره بازی کن</button><button id="menu" class="ghost">انتخاب ربات دیگر</button></section>
+<footer>ساخته‌شده برای هفته پژوهش مدرسه • ایده‌پرداز: کیان</footer>
+<script src="game2.js"></script><script>if('serviceWorker' in navigator){addEventListener('load',()=>navigator.serviceWorker.register('./sw.js'))}</script></body></html>
